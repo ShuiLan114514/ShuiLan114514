@@ -14,7 +14,7 @@
 [![Redmi Note 11T Pro](https://img.shields.io/badge/Redmi%20Note%2011T%20Pro-小米-orange?style=flat-square&logo=xiaomi&logoColor=white)](https://www.mi.com/)
 [![Xiaomi 11](https://img.shields.io/badge/Xiaomi%2011-小米-orange?style=flat-square&logo=xiaomi&logoColor=white)](https://www.mi.com/)
 [![Redmi K30 Ultra](https://img.shields.io/badge/Redmi%20K30%20Ultra-小米-blue?style=flat-square&logo=xiaomi&logoColor=white)](https://www.mi.com/)
-[![Apple iPad Pro 2025 M4 11'](https://img.shields.io/badge/Apple%20iPad%20Pro%202025%20M5%2011'-苹果-blue?style=flat-square&logo=apple&logoColor=white)](https://www.apple.com/)
+[![Apple iPad Pro 2025 M4 11'](https://img.shields.io/badge/Apple%20iPad%20Pro%202025%20M5%2011'-苹果-black?style=flat-square&logo=apple&logoColor=white)](https://www.apple.com/)
 
 ## 🖥️ 常用操作系统
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI2ZmZiI+PHJlY3QgeD0iMi41IiB5PSIyLjUiIHdpZHRoPSI4LjciIGhlaWdodD0iOC43IiByeD0iMC44Ii8+PHJlY3QgeD0iMTIuOCIgeT0iMi41IiB3aWR0aD0iOC43IiBoZWlnaHQ9IjguNyIgcng9IjAuOCIvPjxyZWN0IHg9IjIuNSIgeT0iMTIuOCIgd2lkdGg9IjguNyIgaGVpZ2h0PSI4LjciIHJ4PSIwLjgiLz48cmVjdCB4PSIxMi44IiB5PSIxMi44IiB3aWR0aD0iOC43IiBoZWlnaHQ9IjguNyIgcng9IjAuOCIvPjwvZz48L3N2Zz4=)](https://www.microsoft.com/windows/)
