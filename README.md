@@ -18,7 +18,7 @@
 ## 🖥️ 常用操作系统
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI2ZmZiI+PHJlY3QgeD0iMi41IiB5PSIyLjUiIHdpZHRoPSI4LjciIGhlaWdodD0iOC43IiByeD0iMC44Ii8+PHJlY3QgeD0iMTIuOCIgeT0iMi41IiB3aWR0aD0iOC43IiBoZWlnaHQ9IjguNyIgcng9IjAuOCIvPjxyZWN0IHg9IjIuNSIgeT0iMTIuOCIgd2lkdGg9IjguNyIgaGVpZ2h0PSI4LjciIHJ4PSIwLjgiLz48cmVjdCB4PSIxMi44IiB5PSIxMi44IiB3aWR0aD0iOC43IiBoZWlnaHQ9IjguNyIgcng9IjAuOCIvPjwvZz48L3N2Zz4=)](https://www.microsoft.com/windows/)
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://ubuntu.com/)
-[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://archlinux.org/)
+[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-E95420?style=flat-square&logo=archlinux&logoColor=white)](https://archlinux.org/)
 
 ## 语言 & 工具
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
